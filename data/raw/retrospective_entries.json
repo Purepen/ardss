@@ -1,0 +1,272 @@
+[
+  {
+    "entry_id": "S1_E01",
+    "sprint": 1,
+    "author_role": "Scrum Master",
+    "text": "We have a hard block on sprint delivery because the external vendor has not provided the integration specification we depend on. The wait on this external service has reached ten days with no update. Our integration work depends entirely on the external service team responding. This block on the integration cannot be resolved internally \u2014 we depend on the external party to lift the block. The wait continues and the integration remains stalled.",
+    "primary_risk": "stakeholder",
+    "secondary_risk": "dependency",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S1_E02",
+    "sprint": 1,
+    "author_role": "Developer",
+    "text": "Sprint velocity has collapsed badly again. We planned thirty-four story points and only delivered twenty-one \u2014 a delay of thirteen points. The accumulated delay means we are behind the project deadline by almost a week. If velocity continues to fall we will be late on every remaining milestone. The team is behind schedule and the delay grows sprint by sprint.",
+    "primary_risk": "schedule",
+    "secondary_risk": "resource",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S1_E03",
+    "sprint": 1,
+    "author_role": "Tech Lead",
+    "text": "Technical debt is accumulating faster than we can address it. The code base is fragile \u2014 three modules have zero test coverage and the tests that do exist are unreliable. We keep adding features without time to refactor the underlying fragile architecture. A critical bug in the login module is deferred because the fragile code makes it dangerous to touch. Technical debt and low test coverage are now a serious delivery risk.",
+    "primary_risk": "technical",
+    "secondary_risk": null,
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S1_E04",
+    "sprint": 1,
+    "author_role": "Developer",
+    "text": "The team does not have the bandwidth or capacity to manage the external integration coordination work properly. Only one person has the skill to liaise with third-party teams. Team capacity for this coordination is not allocated in sprint planning. We need bandwidth and skill across more than one person to manage these external dependencies sustainably. Capacity planning must account for this skill gap across the team.",
+    "primary_risk": "dependency",
+    "secondary_risk": "resource",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S1_E05",
+    "sprint": 1,
+    "author_role": "Scrum Master",
+    "text": "Team capacity is critically low and burnout is becoming a real risk. Only one person has the skill and bandwidth to maintain the legacy authentication system. That person is carrying an unsustainable workload and showing clear signs of burnout. The team has zero bandwidth for cross-training. Burnout in this key person would leave us with no capacity or skill to maintain a critical part of the system.",
+    "primary_risk": "resource",
+    "secondary_risk": "technical",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S1_E06",
+    "sprint": 1,
+    "author_role": "QA Engineer",
+    "text": "The project deadline was moved forward by one week without warning. We are behind on delivery with no slack in the sprint to absorb this change. Sprint velocity this week was the lowest recorded on this project and we are late on three deliverables. The delay will cascade into the next sprint. Every sprint we fall further behind and the delay against the deadline widens.",
+    "primary_risk": "schedule",
+    "secondary_risk": "stakeholder",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S2_E07",
+    "sprint": 2,
+    "author_role": "Developer",
+    "text": "Test coverage has dropped to twenty-eight percent across the core modules. The code is fragile and developers avoid making changes without adequate test coverage as a safety net. Technical debt from deferred refactoring is now severe. Known bugs in the backlog number nineteen and the fragile test suite is not catching regressions. We need to refactor critical modules and restore test coverage before the technical debt becomes unmanageable.",
+    "primary_risk": "technical",
+    "secondary_risk": "schedule",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S2_E08",
+    "sprint": 2,
+    "author_role": "Scrum Master",
+    "text": "Two team members have flagged signs of burnout across the last three sprints. Team bandwidth has been over-subscribed and capacity for unplanned work is at zero. Only one person has the skill for backend architectural decisions \u2014 a bandwidth bottleneck that has been noted. The burnout pattern and the uneven skill distribution across the team are logged capacity constraints requiring attention.",
+    "primary_risk": "resource",
+    "secondary_risk": null,
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S2_E09",
+    "sprint": 2,
+    "author_role": "Product Owner",
+    "text": "Mid-sprint scope changes occurred again this sprint because the product owner received stakeholder feedback after planning closed. Requirement changes from the owner arrived mid-sprint and two days of rework were logged as a result. An action item has been raised to consolidate owner feedback and requirement definition before sprint planning. Priority alignment from stakeholders before the sprint start has been requested. The requirement and feedback process at sprint boundaries is a retrospective topic.",
+    "primary_risk": "stakeholder",
+    "secondary_risk": "schedule",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S2_E10",
+    "sprint": 2,
+    "author_role": "Developer",
+    "text": "The owner requirement for the integration feature is in a deferred state. The API specification from the external vendor was submitted for review three weeks ago. Stakeholder feedback from the third-party provider is pending. Priority for this work item has been set to deferred. The requirement definition is in review status pending external vendor input.",
+    "primary_risk": "dependency",
+    "secondary_risk": "stakeholder",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S2_E11",
+    "sprint": 2,
+    "author_role": "Tech Lead",
+    "text": "The authentication module has accumulated serious technical debt. Three separate refactoring deferrals have left the module fragile and difficult to extend. Unit test coverage for this fragile module is at thirty-four percent. We keep adding features on top of fragile code without refactoring the underlying debt. A bug here would be nearly impossible to diagnose given the poor test coverage. Technical debt is now a delivery-threatening risk.",
+    "primary_risk": "technical",
+    "secondary_risk": "resource",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S2_E12",
+    "sprint": 2,
+    "author_role": "Developer",
+    "text": "We missed the sprint deadline for the third time this project. The delay came from underestimating the complexity of the migration task. By mid-sprint we were behind the plan but nobody raised the schedule risk. Sprint velocity is in decline and we are late on delivery again. The accumulated delay means the final project deadline is now at serious risk. We are behind on every key milestone.",
+    "primary_risk": "schedule",
+    "secondary_risk": null,
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S3_E13",
+    "sprint": 3,
+    "author_role": "Developer",
+    "text": "The external notification service we depend on had a six-hour outage. We have no fallback for this external service and the integration was completely broken during the outage. This is the second external service failure this month. We depend entirely on this third-party provider with no SLA guarantee. The integration risk from this external service dependency must be addressed \u2014 we cannot wait for the next outage.",
+    "primary_risk": "dependency",
+    "secondary_risk": "technical",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S3_E14",
+    "sprint": 3,
+    "author_role": "Tech Lead",
+    "text": "The product owner has been unclear about the technical requirements for the new module. Without clear requirements from the owner the team cannot prioritize the architectural work. The feedback from the owner on technical decisions has been contradictory across three sessions. Unclear requirements from the owner are blocking all design decisions. The priority of the technical refactoring cannot be set without clear owner feedback on requirements.",
+    "primary_risk": "technical",
+    "secondary_risk": "stakeholder",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S3_E15",
+    "sprint": 3,
+    "author_role": "QA Engineer",
+    "text": "The team does not have the bandwidth to absorb mid-sprint requirement changes from the product owner. Only one person on the team has the skill and capacity to manage stakeholder communication. Team bandwidth for requirement management is not allocated in sprint planning. Skill and capacity for managing requirement changes has been identified as a gap. Bandwidth for stakeholder coordination has been logged as a formal team capacity concern.",
+    "primary_risk": "stakeholder",
+    "secondary_risk": "schedule",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S3_E16",
+    "sprint": 3,
+    "author_role": "Developer",
+    "text": "A regression bug appeared in the payment module after a rushed hotfix. The bug was caught by a customer rather than our test suite. Test coverage for the payment and discount integration is inadequate \u2014 the area has accumulated technical debt from three rushed releases. A refactor of this fragile integration layer is overdue. Coverage in this fragile module must reach seventy percent and the technical debt must be addressed before the next release cycle.",
+    "primary_risk": "technical",
+    "secondary_risk": "dependency",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S3_E17",
+    "sprint": 3,
+    "author_role": "Developer",
+    "text": "Sprint velocity data shows a declining trend across four consecutive sprints. The project delivery timeline is behind the plan. The gap between planned velocity and actual delivery is noted in the sprint metrics. Sprint deadlines have not been met in recent cycles. A sprint estimation review has been scheduled and planning accuracy has been raised as a retrospective item.",
+    "primary_risk": "schedule",
+    "secondary_risk": null,
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S3_E18",
+    "sprint": 3,
+    "author_role": "Developer",
+    "text": "The mobile team API handover occurred two days behind the sprint timeline. The sprint deadline was not met for this deliverable. Sprint velocity data for the mobile team this cycle is logged. The timing gap is noted. A review of the cross-team handover process is scheduled.",
+    "primary_risk": "dependency",
+    "secondary_risk": "schedule",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S4_E19",
+    "sprint": 4,
+    "author_role": "Scrum Master",
+    "text": "A blocker on the reporting module is pending schema changes from the external data team. The wait on this external input is fifteen business days. The integration work depends on the external team response. The blocker status is logged in the sprint tracking system. The integration work is deferred while the external team responds.",
+    "primary_risk": "resource",
+    "secondary_risk": "schedule",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S4_E20",
+    "sprint": 4,
+    "author_role": "Developer",
+    "text": "Sprint deadline pressure is converting directly into technical debt. We skipped the planned refactoring again because of the delivery deadline. Test coverage is declining because there is no time to write tests under sprint pressure. The code base is becoming increasingly fragile under sustained deadline pressure. Bug count is rising as a direct consequence of deferred refactoring and inadequate test coverage. Technical debt from missed refactoring is now severe.",
+    "primary_risk": "schedule",
+    "secondary_risk": "technical",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S4_E21",
+    "sprint": 4,
+    "author_role": "Product Owner",
+    "text": "The client has not attended three consecutive sprint review sessions and the product owner cannot get feedback to clarify requirements. Unclear requirements from the disengaged stakeholder are blocking the team. The owner cannot confirm priority of the backlog because stakeholder feedback has stopped arriving. The unclear requirement changes that do arrive come too late. Stakeholder disengagement is driving rework and unclear priority decisions.",
+    "primary_risk": "stakeholder",
+    "secondary_risk": null,
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S4_E22",
+    "sprint": 4,
+    "author_role": "Developer",
+    "text": "The sprint review deadline is two days away and we are significantly behind on delivery. Sprint velocity this cycle is thirty percent below the planned target. The accumulated delay across four sprints has left us late on every major milestone. The deadline pressure is damaging both morale and quality. Every sprint we fall further behind the planned velocity and the delay against the overall deadline is becoming critical.",
+    "primary_risk": "schedule",
+    "secondary_risk": "stakeholder",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S4_E23",
+    "sprint": 4,
+    "author_role": "Tech Lead",
+    "text": "We depend on the DevOps team to provision the staging environment and the wait on this external dependency has reached nine business days. The block on integration testing is severe \u2014 we cannot run integration tests while we wait for the external environment. This hard block on the integration pipeline forced us to test in production. We depend entirely on the external DevOps service to lift the block on our integration work.",
+    "primary_risk": "dependency",
+    "secondary_risk": "technical",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S4_E24",
+    "sprint": 4,
+    "author_role": "QA Engineer",
+    "text": "Test coverage has moved from forty-one percent to sixty-eight percent this sprint following a focused refactoring effort. The fragile legacy modules have been addressed and technical debt in the authentication layer is substantially reduced. Bug count is now at four, down from nineteen. The refactor has improved test coverage across the critical modules. Technical debt in the core modules is at a manageable level for the first time this project.",
+    "primary_risk": "technical",
+    "secondary_risk": null,
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S5_E25",
+    "sprint": 5,
+    "author_role": "Scrum Master",
+    "text": "The team skill for technical architecture work is concentrated in one person. Bandwidth and capacity for technical work is logged as a planning constraint. The team skill distribution for technical areas is noted as a gap. Burnout for this person has been flagged as a capacity concern. The skill gap across the team for technical work has been raised in the retrospective.",
+    "primary_risk": "technical",
+    "secondary_risk": "resource",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S5_E26",
+    "sprint": 5,
+    "author_role": "Developer",
+    "text": "Sprint velocity stands at thirty-eight story points this cycle. The sprint deadline was met this cycle \u2014 the first time in five sprints. The prior sprint trend of late delivery is not present in the current cycle data. The schedule variance for this sprint is logged. Sprint planning adjustments are noted as a factor in the velocity data.",
+    "primary_risk": "schedule",
+    "secondary_risk": null,
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S5_E27",
+    "sprint": 5,
+    "author_role": "Tech Lead",
+    "text": "The third-party analytics service we integrated is sending data to an external endpoint we did not audit. The external service dependency was not reviewed before integration. We are now blocked waiting for legal clearance on the external data service. The integration with this third-party provider creates a compliance block we cannot resolve internally. We depend on the external vendor to lift this block and the integration remains stalled.",
+    "primary_risk": "dependency",
+    "secondary_risk": "stakeholder",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S5_E28",
+    "sprint": 5,
+    "author_role": "Developer",
+    "text": "Junior team members are blocked because the external documentation service they depend on has not been updated. The team cannot work independently while we wait on the external vendor to update the integration documentation. This external service block means the team depends entirely on vendor support to proceed. We wait on the external provider and the block is directly damaging team output. The integration dependency on the external service is a critical block on progress.",
+    "primary_risk": "resource",
+    "secondary_risk": "technical",
+    "explicitness": "implicit"
+  },
+  {
+    "entry_id": "S5_E29",
+    "sprint": 5,
+    "author_role": "Product Owner",
+    "text": "A serious conflict exists between engineering priority and business stakeholder expectations. The product owner cannot reconcile the engineering requirement for refactoring with stakeholder demand for new features. The unclear priority is causing repeated rework. Stakeholder feedback is contradictory \u2014 the owner receives conflicting priority signals from different parts of the business. The unclear requirement definition is damaging team morale and delivery.",
+    "primary_risk": "stakeholder",
+    "secondary_risk": "technical",
+    "explicitness": "explicit"
+  },
+  {
+    "entry_id": "S5_E30",
+    "sprint": 5,
+    "author_role": "Scrum Master",
+    "text": "We rolled back the release due to a critical bug in the deployment script. The deployment pipeline is fragile with zero test coverage for the release process. Technical debt in the deployment pipeline is severe. The fragile release process has no automated testing and a bug in this area caused four hours of downtime. We need to urgently refactor the deployment scripts and add test coverage to address the technical debt in this fragile pipeline.",
+    "primary_risk": "dependency",
+    "secondary_risk": "technical",
+    "explicitness": "explicit"
+  }
+]

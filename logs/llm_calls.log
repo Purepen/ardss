@@ -1,0 +1,373 @@
+2026-04-20 23:55:36,780 PROMPT | entry=S1_E01
+2026-04-20 23:55:50,076 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:55:50,139 RESPONSE | entry=S1_E01 | raw=```json
+{
+  "entry_id": "S1_E01",
+  "reasoning": "The entry highlights issues with the product owner's availability and clarity, which are indicative of stakeholder-related risks. The team's struggle to understand acceptance criteria and the need to make a judgement call also suggest a dependency on the product owner for clear requirements. The primary risk is stakeholder due to the product owner's unavailability and contradictory guidance. The secondary risk is dependency, as the team relied on the product owner for clarification.",
+  "primary_category": "stakeholder",
+  "secondary_category": "dependency",
+  "confidence": "high",
+  "evidence": ["The product owner was rarely available", "gave contradictory answers each time", "forced into a frustrating judgement call"]
+}
+```
+2026-04-20 23:55:50,139 PROMPT | entry=S1_E02
+2026-04-20 23:55:51,619 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:55:51,623 RESPONSE | entry=S1_E02 | raw=```json
+{
+  "entry_id": "S1_E02",
+  "reasoning": "The entry highlights a significant shortfall in sprint velocity due to poorly defined requirements and team members being diverted to handle a production incident. These issues point to both resource allocation problems and stakeholder-related challenges in defining requirements.",
+  "primary_category": "resource",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["two team members being pulled away", "poorly defined requirements"]
+}
+```
+2026-04-20 23:55:51,623 PROMPT | entry=S1_E03
+2026-04-20 23:55:54,777 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:55:54,786 RESPONSE | entry=S1_E03 | raw=```json
+{
+  "entry_id": "S1_E03",
+  "reasoning": "The entry highlights the accumulation of technical debt and lack of unit test coverage, indicating a technical risk. The mention of raising the issue in previous sprints without change suggests a stakeholder risk as a secondary category, due to potential lack of action or prioritization by the team or management.",
+  "primary_category": "technical",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["We are accumulating technical debt faster than we can pay it down.", "Three modules now have no unit test coverage at all.", "I raised this in the last two sprints and nothing has changed."]
+}
+```
+2026-04-20 23:55:54,790 PROMPT | entry=S1_E04
+2026-04-20 23:55:57,684 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:55:57,694 RESPONSE | entry=S1_E04 | raw=```json
+{
+  "entry_id": "S1_E04",
+  "reasoning": "Step 1: The entry highlights issues with a third-party payment gateway integration being blocked due to outdated vendor API documentation and lack of response to a support ticket. Step 2: The primary risk category is dependency, as the issue stems from reliance on an external vendor. Step 3: The secondary category is stakeholder, as the vendor's lack of response affects the project's progress. Step 4: Evidence includes quotes about the outdated documentation and the unaddressed ticket. Step 5: The confidence level is high due to clear indications of dependency and stakeholder issues.",
+  "primary_category": "dependency",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": [
+    "The third-party payment gateway integration is blocked.",
+    "The vendor API documentation is outdated and a ticket raised four business days ago has received no reply."
+  ]
+}
+```
+2026-04-20 23:55:57,694 PROMPT | entry=S1_E05
+2026-04-20 23:56:01,468 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:01,476 RESPONSE | entry=S1_E05 | raw=```json
+{
+  "entry_id": "S1_E05",
+  "reasoning": "Step 1: The risk signals present include a single point of knowledge and the impact of absence on project continuity. Step 2: The primary risk category is resource because the issue is centered around the availability of a key team member. Step 3: The secondary category is dependency, as the team's work is dependent on this individual's knowledge. Step 4: The quotes supporting this classification are 'Only one person on the team knows' and 'If they go on leave, we will not be able to maintain or extend that part of the system.' Step 5: The confidence level is high due to the clear indication of reliance on a single resource.",
+  "primary_category": "resource",
+  "secondary_category": "dependency",
+  "confidence": "high",
+  "evidence": ["Only one person on the team knows", "If they go on leave, we will not be able to maintain or extend that part of the system"]
+}
+```
+2026-04-20 23:56:01,478 PROMPT | entry=S1_E06
+2026-04-20 23:56:04,244 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:04,248 RESPONSE | entry=S1_E06 | raw=```json
+{
+  "entry_id": "S1_E06",
+  "reasoning": "The entry highlights a change in the project timeline that was not communicated to the team, leading to concerns about insufficient time for testing. This indicates a schedule risk as the timeline has been compressed. Additionally, the lack of consultation suggests a stakeholder risk, as the team was not involved in the decision-making process.",
+  "primary_category": "schedule",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["The deadline for this feature was moved forward by a week without consulting the team.", "We now have less time to complete testing and I am worried we will ship something with known defects."]
+}
+```
+2026-04-20 23:56:04,248 PROMPT | entry=S2_E07
+2026-04-20 23:56:06,364 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:06,370 RESPONSE | entry=S2_E07 | raw=```json
+{
+  "entry_id": "S2_E07",
+  "reasoning": "The broken CI pipeline is a technical issue that is causing delays and leading developers to skip tests, which impacts the schedule. The primary risk is technical because the pipeline's inefficiency is the root cause. The secondary risk is schedule due to the impact on deadlines and test coverage.",
+  "primary_category": "technical",
+  "secondary_category": "schedule",
+  "confidence": "high",
+  "evidence": ["The CI pipeline is broken", "Developers are skipping tests to meet deadlines"]
+}
+```
+2026-04-20 23:56:06,370 PROMPT | entry=S2_E08
+2026-04-20 23:56:08,366 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:08,367 RESPONSE | entry=S2_E08 | raw=```json
+{
+  "entry_id": "S2_E08",
+  "reasoning": "The entry highlights issues related to team members experiencing burnout due to an unsustainable workload, which indicates a resource risk. The mention of the workload not being sustainable for the past three sprints suggests a potential schedule risk as well, but the primary concern is the team's capacity and well-being.",
+  "primary_category": "resource",
+  "secondary_category": "schedule",
+  "confidence": "high",
+  "evidence": ["Two team members are showing signs of burnout.", "The workload has not been sustainable for the past three sprints."]
+}
+```
+2026-04-20 23:56:08,368 PROMPT | entry=S2_E09
+2026-04-20 23:56:12,061 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:12,077 RESPONSE | entry=S2_E09 | raw=```json
+{
+  "entry_id": "S2_E09",
+  "reasoning": "The entry describes a recurring issue where scope changes occur mid-sprint, leading to displacement of already started work. This indicates a disruption in the planned schedule and suggests stakeholder influence in altering the backlog after planning. The primary risk is related to schedule due to the impact on sprint planning and execution. Stakeholder involvement is a secondary factor as they are likely responsible for the scope changes.",
+  "primary_category": "schedule",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["Mid-sprint scope changes occurred again", "Items were added to the backlog after planning had closed"]
+}
+```
+2026-04-20 23:56:12,077 PROMPT | entry=S2_E10
+2026-04-20 23:56:14,376 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:14,376 RESPONSE | entry=S2_E10 | raw=```json
+{
+  "entry_id": "S2_E10",
+  "reasoning": "The entry indicates that the data team has not delivered schema changes, which have caused the expected handover date to move multiple times. This affects the ability to meet the sprint goal, indicating a schedule risk. The dependency on the data team's deliverables also suggests a dependency risk.",
+  "primary_category": "schedule",
+  "secondary_category": "dependency",
+  "confidence": "high",
+  "evidence": ["The expected handover date has moved three times.", "The sprint goal cannot be met without this input."]
+}
+```
+2026-04-20 23:56:14,376 PROMPT | entry=S2_E11
+2026-04-20 23:56:16,483 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:16,491 RESPONSE | entry=S2_E11 | raw=```json
+{
+  "entry_id": "S2_E11",
+  "reasoning": "The entry highlights issues with the authentication module becoming fragile due to accumulated shortcuts and low unit test coverage. These are technical concerns as they relate to the quality and maintainability of the code. The decision to defer refactoring indicates a potential resource issue, as it suggests a lack of time or personnel to address technical debt.",
+  "primary_category": "technical",
+  "secondary_category": "resource",
+  "confidence": "high",
+  "evidence": ["accumulate shortcuts", "module is now fragile", "unit test coverage for this module is currently at 34 percent"]
+}
+```
+2026-04-20 23:56:16,491 PROMPT | entry=S2_E12
+2026-04-20 23:56:18,532 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:18,532 RESPONSE | entry=S2_E12 | raw=```json
+{
+  "entry_id": "S2_E12",
+  "reasoning": "The team missed the sprint deadline due to underestimating the complexity of a task, which directly impacts the schedule. The complexity of the data migration script indicates a technical challenge. The delay in escalation suggests a potential stakeholder communication issue, but it is not the primary concern.",
+  "primary_category": "schedule",
+  "secondary_category": "technical",
+  "confidence": "high",
+  "evidence": ["We missed the sprint deadline by two days.", "The team had underestimated the complexity of the data migration script."]
+}
+```
+2026-04-20 23:56:18,532 PROMPT | entry=S3_E13
+2026-04-20 23:56:20,580 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:20,582 RESPONSE | entry=S3_E13 | raw=```json
+{
+  "entry_id": "S3_E13",
+  "reasoning": "The entry highlights a risk related to the reliance on an external service that experienced downtime, affecting the project's ability to send notifications. This indicates a dependency risk as the project depends on an external provider. The lack of a fallback mechanism and SLA suggests a technical risk as well, due to insufficient planning for service outages.",
+  "primary_category": "dependency",
+  "secondary_category": "technical",
+  "confidence": "high",
+  "evidence": ["The external notification service we depend on went down", "We have no fallback mechanism", "we have no SLA with the provider"]
+}
+```
+2026-04-20 23:56:20,582 PROMPT | entry=S3_E14
+2026-04-20 23:56:23,243 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:23,244 RESPONSE | entry=S3_E14 | raw=```json
+{
+  "entry_id": "S3_E14",
+  "reasoning": "The entry highlights issues related to the team's capacity being overstretched due to involvement in multiple workstreams, leading to context-switching and declining quality. This primarily indicates a resource risk as it pertains to the allocation and management of team members' time and effort. There is also a potential secondary schedule risk because the need to make a decision about capacity allocation suggests that current scheduling may not be sustainable.",
+  "primary_category": "resource",
+  "secondary_category": "schedule",
+  "confidence": "high",
+  "evidence": ["The team's bandwidth is stretched", "People are context-switching constantly", "We need to make a decision about capacity allocation"]
+}
+```
+2026-04-20 23:56:23,244 PROMPT | entry=S3_E15
+2026-04-20 23:56:25,495 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:25,496 RESPONSE | entry=S3_E15 | raw=```json
+{
+  "entry_id": "S3_E15",
+  "reasoning": "The entry highlights that the search feature requirements were amended multiple times, impacting the work delivered. This indicates a stakeholder-related issue due to changing requirements. The request for a stakeholder alignment session further supports this. The impact on delivered work suggests a schedule risk as well.",
+  "primary_category": "stakeholder",
+  "secondary_category": "schedule",
+  "confidence": "high",
+  "evidence": ["requirements were amended three times", "impact on delivered work has been considerable", "stakeholder alignment session has been requested"]
+}
+```
+2026-04-20 23:56:25,496 PROMPT | entry=S3_E16
+2026-04-20 23:56:28,158 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:28,160 RESPONSE | entry=S3_E16 | raw=```json
+{
+  "entry_id": "S3_E16",
+  "reasoning": "The entry highlights a regression issue introduced by a hotfix, which was not detected by the existing test suite. This indicates a technical risk due to inadequate test coverage. Additionally, the fact that the regression was caught by a customer suggests a stakeholder risk, as it impacts customer satisfaction and trust.",
+  "primary_category": "technical",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["introduced a regression in the payment module", "Our test suite does not cover the integration", "regression was caught by a customer"]
+}
+```
+2026-04-20 23:56:28,161 PROMPT | entry=S3_E17
+2026-04-20 23:56:30,201 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:30,208 RESPONSE | entry=S3_E17 | raw=```json
+{
+  "entry_id": "S3_E17",
+  "reasoning": "The entry highlights a consistent delay in delivery, with a declining velocity over multiple sprints and an increasing backlog, indicating a schedule risk. The lack of explicit discussion in stand-ups suggests a stakeholder issue as a secondary concern, as it implies a communication or engagement problem.",
+  "primary_category": "schedule",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["Delivery is behind schedule again.", "Velocity has been declining for four consecutive sprints", "The trend is noted in the data but has not been raised explicitly in stand-ups."]
+}
+```
+2026-04-20 23:56:30,208 PROMPT | entry=S3_E18
+2026-04-20 23:56:32,396 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:32,407 RESPONSE | entry=S3_E18 | raw=```json
+{
+  "entry_id": "S3_E18",
+  "reasoning": "The entry describes a delay in delivering API endpoints, which affected the mobile team's sprint goal. This indicates a schedule risk due to the late delivery. Additionally, the frustration between teams suggests a stakeholder risk due to the impact on team relations.",
+  "primary_category": "schedule",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["waiting on API endpoints", "delivered them two days late", "growing frustration between the teams"]
+}
+```
+2026-04-20 23:56:32,407 PROMPT | entry=S4_E19
+2026-04-20 23:56:34,899 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:34,910 RESPONSE | entry=S4_E19 | raw=```json
+{
+  "entry_id": "S4_E19",
+  "reasoning": "Step 1: The risk signals present include the loss of a senior developer and the impact on team morale and engagement. Step 2: The primary risk category is resource due to the loss of a key team member. Step 3: The secondary category is stakeholder because the drop in morale and engagement affects team dynamics and stakeholder interactions. Step 4: Supporting quotes include the loss of a senior developer and low morale. Step 5: The confidence level is high due to clear evidence of resource and stakeholder impact.",
+  "primary_category": "resource",
+  "secondary_category": "stakeholder",
+  "confidence": "high",
+  "evidence": ["We lost a senior developer to another project this sprint.", "morale is low and I am seeing a drop in engagement during ceremonies."]
+}
+```
+2026-04-20 23:56:34,911 PROMPT | entry=S4_E20
+2026-04-20 23:56:36,559 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:36,563 RESPONSE | entry=S4_E20 | raw=```json
+{
+  "entry_id": "S4_E20",
+  "reasoning": "The entry highlights a delay in finalizing an architecture decision regarding the message queue, which is causing a slowdown in feature delivery. This indicates a technical risk due to the architectural uncertainty. Additionally, the delay is impacting the schedule, as it is slowing down the entire process.",
+  "primary_category": "technical",
+  "secondary_category": "schedule",
+  "confidence": "high",
+  "evidence": ["The architecture decision around the message queue has not been finalised.", "The uncertainty is slowing everything down."]
+}
+```
+2026-04-20 23:56:36,566 PROMPT | entry=S4_E21
+2026-04-20 23:56:38,323 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:38,332 RESPONSE | entry=S4_E21 | raw=```json
+{
+  "entry_id": "S4_E21",
+  "reasoning": "The absence of client attendance at sprint reviews indicates a stakeholder engagement issue, as the client is not providing updated direction. This lack of input can lead to misalignment with client needs, making stakeholder the primary category. The continuation of development based on outdated requirements suggests a dependency on client feedback, making dependency a secondary category.",
+  "primary_category": "stakeholder",
+  "secondary_category": "dependency",
+  "confidence": "high",
+  "evidence": ["Three consecutive sprint reviews were held without client attendance.", "Development continued based on requirements from five weeks prior."]
+}
+```
+2026-04-20 23:56:38,332 PROMPT | entry=S4_E22
+2026-04-20 23:56:40,292 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:40,295 RESPONSE | entry=S4_E22 | raw=```json
+{
+  "entry_id": "S4_E22",
+  "reasoning": "The entry indicates a risk related to the schedule as the sprint review is imminent and the core functionality is not complete. There is also a technical risk due to the need to hardcode values and hide incomplete sections, which suggests a workaround that may affect the quality of the demo. The discomfort expressed by the team member suggests a potential stakeholder issue, but it is not the primary concern.",
+  "primary_category": "schedule",
+  "secondary_category": "technical",
+  "confidence": "high",
+  "evidence": ["The sprint review is in two days and we have not finished the core functionality.", "it will require us to hardcode some values and hide incomplete sections."]
+}
+```
+2026-04-20 23:56:40,295 PROMPT | entry=S4_E23
+2026-04-20 23:56:44,337 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:44,338 RESPONSE | entry=S4_E23 | raw=```json
+{
+  "entry_id": "S4_E23",
+  "reasoning": "The entry indicates a blockage due to waiting for DevOps to provision the staging environment, which is a dependency issue. This delay affects the schedule as integration tests cannot proceed without the staging environment, leading to testing in production. The primary risk is dependency because the team is reliant on DevOps to move forward. The secondary risk is schedule due to the delay impacting the timeline.",
+  "primary_category": "dependency",
+  "secondary_category": "schedule",
+  "confidence": "high",
+  "evidence": ["blocked waiting for DevOps", "pending for nine business days"]
+}
+```
+2026-04-20 23:56:44,340 PROMPT | entry=S4_E24
+2026-04-20 23:56:47,148 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:47,150 RESPONSE | entry=S4_E24 | raw=```json
+{
+  "entry_id": "S4_E24",
+  "reasoning": "The entry discusses the integration of a new testing framework and its impact on test coverage and authoring time. The improvements in coverage and reduction in authoring time suggest a technical enhancement. There are no indications of issues related to schedule, resources, stakeholders, or dependencies.",
+  "primary_category": "technical",
+  "secondary_category": null,
+  "confidence": "high",
+  "evidence": ["The new testing framework has been integrated", "Coverage has moved from 41 percent to 68 percent", "Test authoring time has decreased"]
+}
+```
+2026-04-20 23:56:47,150 PROMPT | entry=S5_E25
+2026-04-20 23:56:49,868 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:49,868 RESPONSE | entry=S5_E25 | raw=```json
+{
+  "entry_id": "S5_E25",
+  "reasoning": "Step 1: The risk signals present include inconsistent application of the definition of done, lack of peer review, and absence of test sign-off, leading to hidden defects. Step 2: The primary risk category is technical because the issue directly affects the quality and integrity of the product. Step 3: The secondary category is dependency, as the completion of tasks depends on peer review and test sign-off processes. Step 4: Extracted quotes support the classification. Step 5: The confidence level is high due to clear evidence of technical issues.",
+  "primary_category": "technical",
+  "secondary_category": "dependency",
+  "confidence": "high",
+  "evidence": [
+    "definition of done is not consistently applied",
+    "tickets are being marked as done without peer review or test sign-off"
+  ]
+}
+```
+2026-04-20 23:56:49,868 PROMPT | entry=S5_E26
+2026-04-20 23:56:51,599 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:51,601 RESPONSE | entry=S5_E26 | raw=```json
+{
+  "entry_id": "S5_E26",
+  "reasoning": "The entry highlights that the team is ahead of schedule due to restructuring and a new sprint cadence, indicating a positive change in schedule management. The mention of increased velocity suggests improved resource utilization.",
+  "primary_category": "schedule",
+  "secondary_category": "resource",
+  "confidence": "high",
+  "evidence": ["We are ahead of schedule", "Velocity is up to 38 story points"]
+}
+```
+2026-04-20 23:56:51,602 PROMPT | entry=S5_E27
+2026-04-20 23:56:53,198 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:53,200 RESPONSE | entry=S5_E27 | raw=```json
+{
+  "entry_id": "S5_E27",
+  "reasoning": "The entry highlights a risk related to the integration of a third-party SDK that is sending data to an unverified endpoint, which has legal implications under GDPR. This indicates a dependency risk due to reliance on an external component. Additionally, the need for auditing or removal of the SDK suggests a technical challenge.",
+  "primary_category": "dependency",
+  "secondary_category": "technical",
+  "confidence": "high",
+  "evidence": ["The third-party analytics SDK we integrated", "Legal has flagged this as a potential GDPR issue"]
+}
+```
+2026-04-20 23:56:53,200 PROMPT | entry=S5_E28
+2026-04-20 23:56:54,965 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:54,971 RESPONSE | entry=S5_E28 | raw=```json
+{
+  "entry_id": "S5_E28",
+  "reasoning": "The entry highlights issues related to the lack of mentorship and onboarding process for junior developers, which indicates a resource risk due to inadequate support and training. This can also lead to technical risks as the developers may not perform optimally without proper guidance. The repeated questions suggest inefficiencies that could impact the team's productivity.",
+  "primary_category": "resource",
+  "secondary_category": "technical",
+  "confidence": "high",
+  "evidence": [
+    "junior developers on the team are struggling without adequate mentorship",
+    "do not have a formal onboarding process",
+    "answers are not documented anywhere"
+  ]
+}
+```
+2026-04-20 23:56:54,971 PROMPT | entry=S5_E29
+2026-04-20 23:56:57,395 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:57,402 RESPONSE | entry=S5_E29 | raw=```json
+{
+  "entry_id": "S5_E29",
+  "reasoning": "Step 1: The risk signals present include a conflict between engineering and business priorities, indicating a misalignment of goals. Step 2: The primary risk category is stakeholder, as the conflict arises from differing priorities between the engineering team and the business. Step 3: The secondary category is technical, as the engineering team wants to refactor, which is a technical concern. Step 4: The quotes supporting the classification are 'conflict between what the engineering team thinks the priority should be and what the business is asking for' and 'Engineering wants to refactor before adding more features but the business is pushing for new functionality.' Step 5: The confidence level is high due to clear evidence of stakeholder conflict and technical considerations.",
+  "primary_category": "stakeholder",
+  "secondary_category": "technical",
+  "confidence": "high",
+  "evidence": [
+    "conflict between what the engineering team thinks the priority should be and what the business is asking for",
+    "Engineering wants to refactor before adding more features but the business is pushing for new functionality"
+  ]
+}
+```
+2026-04-20 23:56:57,402 PROMPT | entry=S5_E30
+2026-04-20 23:56:59,082 HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 23:56:59,084 RESPONSE | entry=S5_E30 | raw=```json
+{
+  "entry_id": "S5_E30",
+  "reasoning": "The entry describes a critical bug in the deployment script that led to a rollback, indicating a technical issue. The lack of documentation and unavailability of the person who wrote the script suggest a resource issue. The primary risk is technical due to the bug, while the secondary risk is resource due to the absence of documentation and the script author.",
+  "primary_category": "technical",
+  "secondary_category": "resource",
+  "confidence": "high",
+  "evidence": ["critical bug in the deployment script", "procedure was not documented", "person who wrote the script was not reachable"]
+}
+```
